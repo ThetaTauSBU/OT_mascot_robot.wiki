@@ -3,6 +3,7 @@ Code reviewing is a sacred task that you have been entrusted with to ensure:
 1. PRs are formatted correctly to guarantee standardization
 2. Coding conventions are followed
 3. Code is robust and optimized
+4. At least 1 reviewer and Joey approves of a PR before merging
 
 ## PR Formatting
 When reviewing a PR the first thing you must look for is formatting:
@@ -41,3 +42,11 @@ Generally for optimization look for these things:
 2. If a syscall is being used, is it really necessary? Will a libcall be more appropriate?
 3. **Check for memory leaks**
 4. Would using heap memory or stack memory be more appropriate for a data structure?
+
+## When does a PR get merged?
+Anyone may review and approve/reject any PR. You will be added to **all** PRs automatically.
+In order for a PR to be merge ready these conditions must be satisfied:
+1. You may not review your own PR 
+2. Approval from any reviewer
+3. Approval from Joey
+The contributor doesn't have merging privileges (unless they are a reviewer) so it is the responsibility of the **last** reviewer (either Joey or yourself whoever reviews last) to merge the PR.

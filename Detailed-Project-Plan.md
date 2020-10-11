@@ -36,7 +36,7 @@ If you want to connect to the Pi via Putty from outside the LAN, instead of conn
 
 Also note, every time you turn on and off the router, it will change its outside IP address, so you'll have to and find it every time you plug it in again.
 
-We will verify completion of this step by having every contributor SSH onto the Pi.
+We will verify completion of this step by having every contributor SSH into the Pi.
 
 # Milestone 2: Voice Recognition
 # Milestone 3: Face Recognition

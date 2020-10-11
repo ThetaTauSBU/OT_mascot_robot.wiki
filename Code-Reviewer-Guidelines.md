@@ -37,7 +37,7 @@ Generally for robustness look for these things:
 1. Is there error handling?
 2. Does the code clean up resources and provide an error msg as to what went wrong?
 3. Would the function be better if it returned status codes?
-3a. Are status codes for that function documented?
+4. Are status codes for that function documented?
 
 Generally for optimization look for these things:
 1. O(n^2), O(n^3), O(n^4)... algo? See if an optimization can be made with dictionaries or trees

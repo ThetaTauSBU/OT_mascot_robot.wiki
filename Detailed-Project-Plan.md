@@ -24,7 +24,7 @@ password: raspberry
 Once you are in play with some bash commands (`clear`, `ls -la`, `echo hello`, `cd /`). Verify you can use the command `ifconfig`, `python3`, and `pip`
 
 ## Making the Pi SSH-able
-Aight. This is gunna get really wild. This task is highly dependent on the type of router the Pi is connected to, and the ISP. Generally what needs to be done here is to set up port forwarding at port 22. Here is an abstraction of the steps needed:
+Aight. This is gunna get really wild. Depending on how painful this task is, we might just turn to alternate solutions. This task is highly dependent on the type of router the Pi is connected to, and the ISP. Generally what needs to be done here is to set up port forwarding at port 22. Here is an abstraction of the steps needed:
 
 1. Connect to the router's settings page by putting the router's local IP address into the web browser on a PC. The local IP is usually either 192.168.0.1, or 192.168.0.0, depending on the brand of the router. It will ask you for a username and password, and unless you changed it, it's usually admin (username) and password (password), or admin and admin.
 

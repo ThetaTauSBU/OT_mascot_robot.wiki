@@ -1,7 +1,8 @@
 ## Buckle up fellas because this will be a journey...
-The project is broken up into four discrete milestones in order to encapsulate logical chunks of work.
+The project is broken up into five discrete milestones in order to encapsulate logical chunks of work.
 * Milestone 1: Pi set up
 * Milestone 2: Voice Recognition
+* Milestone 3: LCD Response
 * Milestone 3: Face Recognition
 * Milestone 4: Motor Implementation
 
@@ -39,7 +40,8 @@ Also note, every time you turn on and off the router, it will change its outside
 We will verify completion of this step by having every contributor SSH into the Pi.
 
 # Milestone 2: Voice Recognition
-# Milestone 3: Face Recognition
+# Milestone 3: LCD Response
+# Milestone 4: Face Recognition
 Will be updated after 10/13
-# Milestone 4: Motor Implementation
+# Milestone 5: Motor Implementation
 Will be updated after 10/14

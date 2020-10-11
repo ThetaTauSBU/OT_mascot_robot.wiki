@@ -41,9 +41,9 @@ Generally for robustness look for these things:
 
 Generally for optimization look for these things:
 1. O(n^2), O(n^3), O(n^4)... algo? See if an optimization can be made with dictionaries or trees
-2. If a syscall is being used, is it really necessary? Would a libcall be more appropriate?
-3. **Check for memory leaks**
-4. Would using heap memory or stack memory be more appropriate for a data structure?
+2. (For people who know C) If a syscall is being used, is it really necessary? Would a libcall be more appropriate?
+3. **(For people who know C) Check for memory leaks**
+4. (For people who know C) Would using heap memory or stack memory be more appropriate for a data structure?
 
 ## When does a PR get merged?
 Anyone may review and approve/reject any PR. You will be added to **all** PRs automatically.

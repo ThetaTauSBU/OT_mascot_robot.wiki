@@ -1,4 +1,4 @@
-DO NOT FOLLOW THESE STEPS, THEY STILL NEED TO BE TESTED AND REFINED -JOEY
+## **DO NOT FOLLOW THESE STEPS, THEY STILL NEED TO BE TESTED AND REFINED -JOEY**
 1. Fork this repo
 2. Go to https://github.com/your_username/OT_mascot_robot and hit the green Code button and copy the git URL ![](https://github.com/ThetaTauSBU/OT_mascot_robot/blob/main/wiki_images/clone.png)
 3. Run this command in your terminal `$ git clone https://github.com/your_username/OT_mascot_robot.git`

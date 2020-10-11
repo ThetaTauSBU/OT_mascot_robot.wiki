@@ -40,4 +40,6 @@ We will verify completion of this step by having every contributor SSH onto the 
 
 # Milestone 2: Voice Recognition
 # Milestone 3: Face Recognition
+Will be updated after 10/13
 # Milestone 4: Motor Implementation
+Will be updated after 10/14

@@ -51,4 +51,5 @@ In order for a PR to be merge ready these conditions must be satisfied:
 1. You may not review your own PR 
 2. Approval from any reviewer
 3. Approval from Joey
+
 The contributor doesn't have merging privileges (unless they are a reviewer) so it is the responsibility of the **last** reviewer (either Joey or yourself whoever reviews last) to merge the PR.

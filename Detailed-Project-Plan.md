@@ -3,8 +3,8 @@ The project is broken up into five discrete milestones in order to encapsulate l
 * Milestone 1: Pi set up
 * Milestone 2: Voice Recognition
 * Milestone 3: LCD Response
-* Milestone 3: Face Recognition
-* Milestone 4: Motor Implementation
+* Milestone 4: Face Recognition
+* Milestone 5: Motor Implementation
 
 # Milestone 1: Pi set up
 TL;DR Here is the work required to complete this milestone:

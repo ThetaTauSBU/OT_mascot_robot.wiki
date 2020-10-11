@@ -30,7 +30,7 @@ Arduino C/C++: https://courses.ideate.cmu.edu/16-223/f2016/text/resrc/coding-sty
 
 Python: https://www.python.org/dev/peps/pep-0008/
 
-## Robust and optimized Code
+## Robust and Optimized Code
 This one is tough. Don't stress so much over this point because it's hard to know whether code is "robust" or "optimized". 
 
 Generally for robustness look for these things:
@@ -43,7 +43,7 @@ Generally for optimization look for these things:
 1. O(n^2), O(n^3), O(n^4)... algo? See if an optimization can be made with dictionaries or trees
 2. (For people who know C) If a syscall is being used, is it really necessary? Would a libcall be more appropriate?
 3. **(For people who know C) Check for memory leaks**
-4. (For people who know C) Would using heap memory or stack memory be more appropriate for a data structure?
+4. (For people who know C) Would using heap memory or stack memory be more appropriate for the data structure?
 
 ## When does a PR get merged?
 Anyone may review and approve/reject any PR. You will be added to **all** PRs automatically.

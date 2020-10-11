@@ -25,6 +25,7 @@ TL;DR On surface level, check for these items:
 6. **(For people who know C) Check for memory leaks**
 
 Familiarize yourself with the corresponding guidelines for the programming language in the PR you are about to review.
+
 Arduino C/C++: https://courses.ideate.cmu.edu/16-223/f2016/text/resrc/coding-style-guide.html
 
 Python: https://www.python.org/dev/peps/pep-0008/

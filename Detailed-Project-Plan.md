@@ -40,6 +40,11 @@ Also note, every time you turn on and off the router, it will change its outside
 We will verify completion of this step by having every contributor SSH into the Pi.
 
 # Milestone 2: Voice Recognition
+TL;DR Here is the work required to complete this milestone:
+* Install `voicecommand` onto the Pi
+* Verify the installation is working
+* Have `voicecommand` accept either `.wav` or free speech as input.
+
 Thankfully we won't have to do too much coding to implement voice recognition since the voice recognition software is something we'll download from the internet. In order to download the software execute the following commands one after the other:
 ```
 $ wget –-no-check-certificate “http://goo.gl/KrwrBa” -O PiAUISuite.tar.gz

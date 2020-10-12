@@ -43,7 +43,8 @@ We will verify completion of this step by having every contributor SSH into the 
 TL;DR Here is the work required to complete this milestone:
 * Install `voicecommand` onto the Pi
 * Verify the installation is working
-* Have `voicecommand` accept either `.wav` or free speech as input.
+* Update `voicecommand` config to support use cases specified
+* (Bonus) Have `voicecommand` accept either `.wav` or free speech as input.
 
 Thankfully we won't have to do too much coding to implement voice recognition since the voice recognition software is something we'll download from the internet. In order to download the software execute the following commands one after the other:
 ```
@@ -56,7 +57,7 @@ During installation you will be asked questions and respond with y/n. Just press
 
 You can verify the voice-to-text conversion by running `./speech-recog.sh` in the directory: `/home/pi/PiAUISuite/VoiceCommand` The software is activated to run continuously when you execute the command `sudo voicecommand -c` in the terminal. By default, the keyword used to activate it is "Pi" — only after saying "Pi" while it is listening can you execute the other commands. Change the keyword from "Pi" to "Mascot" for now. You can change the keyword and other voice commands and actions by opening the commands configuration file. To do this, enter the command `voicecommand -e`. Inside this, you can see various options for setting the keyword, the speech response, etc. Please remove the "#" before the lines in the file when changing them.
 
-In order to test this module without having the device physically present, you will have to record sound bytes in `.wav` format and redirect input into `voicecommand`
+This isn't required but it'd be a nice quality of life improvement: to test this module without having the device physically present, you will have to record sound bytes in `.wav` format and redirect input into `voicecommand`
 ## Use Cases to support
 1. Identify next event. (ex. "When is the next event?")
 2. Identify active member count. (ex. "How many active members?")

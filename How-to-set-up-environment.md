@@ -1,6 +1,7 @@
-## **DO NOT FOLLOW THESE STEPS YET, THEY STILL NEED TO BE TESTED AND REFINED. FINALIZED ON 10/14 -JOEY**
+Follow the steps here for "Run Raspberry Pi on VirtualBox"
 https://raspberrytips.com/run-raspberry-in-virtual-machine/#Download_Raspbian_image
 
+Once you are on the Pi image on VirtualBox follow these steps:
 1. Fork this repo
 2. Go to https://github.com/your_username/OT_mascot_robot and hit the green Code button and copy the git URL ![](https://github.com/ThetaTauSBU/OT_mascot_robot/blob/main/wiki_images/clone.png)
 3. Run this command in your terminal `$ git clone https://github.com/your_username/OT_mascot_robot.git`

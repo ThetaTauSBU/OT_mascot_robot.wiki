@@ -1,4 +1,4 @@
-## **DO NOT FOLLOW THESE STEPS, THEY STILL NEED TO BE TESTED AND REFINED -JOEY**
+## **DO NOT FOLLOW THESE STEPS YET, THEY STILL NEED TO BE TESTED AND REFINED. FINALIZED ON 10/14 -JOEY**
 https://raspberrytips.com/run-raspberry-in-virtual-machine/#Download_Raspbian_image
 
 1. Fork this repo

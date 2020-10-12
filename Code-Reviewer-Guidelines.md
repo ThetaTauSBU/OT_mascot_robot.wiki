@@ -26,7 +26,7 @@ TL;DR On surface level, check for these items:
 
 Familiarize yourself with the corresponding guidelines for the programming language in the PR you are about to review.
 
-Arduino C/C++: https://courses.ideate.cmu.edu/16-223/f2016/text/resrc/coding-style-guide.html
+C/C++: https://google.github.io/styleguide/cppguide.html
 
 Python: https://www.python.org/dev/peps/pep-0008/
 

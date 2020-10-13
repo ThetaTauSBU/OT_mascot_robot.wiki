@@ -1,10 +1,10 @@
 ## Buckle up fellas because this will be a journey...
 The project is broken up into five discrete milestones in order to encapsulate logical chunks of work.
-* Milestone 1: Pi set up
-* Milestone 2: Voice Recognition
-* Milestone 3: LCD Response
-* Milestone 4: Face Recognition
-* Milestone 5: Motor Implementation
+* [Milestone 1: Pi set up](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Detailed-Project-Plan#milestone-1-pi-set-up)
+* [Milestone 2: Voice Recognition](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Detailed-Project-Plan#milestone-2-voice-recognition)
+* [Milestone 3: LCD Response](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Detailed-Project-Plan#milestone-3-lcd-response)
+* [Milestone 4: Face Recognition](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Detailed-Project-Plan#milestone-4-face-recognition)
+* [Milestone 5: Motor Implementation](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Detailed-Project-Plan#milestone-5-motor-implementation)
 
 # Milestone 1: Pi set up
 TL;DR Here is the work required to complete this milestone:

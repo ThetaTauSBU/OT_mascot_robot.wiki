@@ -5,6 +5,9 @@ Code reviewing is a sacred task that you have been entrusted with to ensure:
 3. Code is robust and optimized
 4. At least 1 reviewer and Joey approves of a PR before merging
 
+Table of Contents
+*
+
 ## PR Formatting
 When reviewing a PR the first thing you must look for is formatting:
 1. Is the PR tagged with its corresponding task ID?

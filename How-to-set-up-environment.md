@@ -1,11 +1,13 @@
+## Raspberry Pi VM set up
 Follow the steps here for "Run Raspberry Pi on VirtualBox"
 https://raspberrytips.com/run-raspberry-in-virtual-machine/#Download_Raspbian_image
 
-**IF YOU ARE ON MACOS**
+## **IF YOU ARE ON MACOS**
 
 When you try to boot raspbian on virtualbox and virtualbox crashes, go to your terminal and run `$ sudo virtualbox`
 From now on this is the only way you should access virtualbox and the raspbian vm.
 
+## Setting up the Repo
 Once you are on the Pi image on VirtualBox follow these steps:
 1. Fork this repo
 2. Go to https://github.com/your_username/OT_mascot_robot and hit the green Code button and copy the git URL ![](https://github.com/ThetaTauSBU/OT_mascot_robot/blob/main/wiki_images/clone.png)

@@ -6,7 +6,10 @@ Code reviewing is a sacred task that you have been entrusted with to ensure:
 4. At least 1 reviewer and Joey approves of a PR before merging
 
 Table of Contents
-*
+* [PR Formatting](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Code-Reviewer-Guidelines#pr-formatting)
+* [Coding Conventions](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Code-Reviewer-Guidelines#coding-conventions)
+* [Robust and Optimized Code](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Code-Reviewer-Guidelines#robust-and-optimized-code)
+* [When does a PR get merged?](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Code-Reviewer-Guidelines#when-does-a-pr-get-merged)
 
 ## PR Formatting
 When reviewing a PR the first thing you must look for is formatting:

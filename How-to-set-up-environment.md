@@ -19,4 +19,4 @@ Once you are on the Pi image on VirtualBox follow these steps:
 # Staying up to date
 1. Update your local repo to the latest version of main `$ git fetch upstream`
 2. Check out your fork's local master branch. `$ git checkout main`
-3. Merge the changes from upstream/master into your local master branch. `$ git merge upstream/main`
+3. Merge the changes from upstream/master into your local master branch or feature branch. `$ git pull upstream/main`

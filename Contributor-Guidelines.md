@@ -1,10 +1,10 @@
 Everything you need to know to contribute
 ## Table of Contents
-* Project Boards
-* Issues & Issue Tags
-* How to work on a feature
-* Pull Request Guidelines
-* Coding Conventions
+* [Project Boards](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Contributor-Guidelines#project-boards)
+* [Issues & Issue Tags](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Contributor-Guidelines#issues--issue-tags)
+* [How to work on a feature](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Contributor-Guidelines#how-to-work-on-a-feature)
+* [Pull Request Guidelines](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Contributor-Guidelines#pull-request-guidelines)
+* [Coding Conventions](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Contributor-Guidelines#coding-conventions)
 
 ## [Project Boards](https://github.com/ThetaTauSBU/OT_mascot_robot/projects)
 There are project boards for every corresponding milestone. Each project board is populated with issue cards that relates to the milestone. Issues will be created and assigned by Joey. 

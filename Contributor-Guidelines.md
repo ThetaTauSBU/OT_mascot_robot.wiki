@@ -15,7 +15,7 @@ There are project boards for every corresponding milestone. Each project board i
 ![](https://github.com/ThetaTauSBU/OT_mascot_robot/blob/main/wiki_images/projects_issues.png)
 
 ## [Issues & Issue Tags](https://github.com/ThetaTauSBU/OT_mascot_robot/issues)
-Issues will provide a high level description of what needs to be accomplished for a given task. The contributor has freedom to implement their solution however they want. Issues can be tagged to provide some smaller details. For instance, an issue tagged with `Python` is obviously an issue that will require knowledge and implementation in python. Certain issues are reserved for certain team members so that difficulty of a task is proportion to one's experience and everyone can contribute to the project.
+Issues will provide a high level description of what needs to be accomplished for a given task. The contributor has freedom to implement their solution however they want. Issues can be tagged to provide some smaller details. For instance, an issue tagged with `Python` is obviously an issue that will require knowledge and implementation in python. Certain issues are reserved for certain team members so that difficulty of a task is proportional to one's experience and everyone can contribute to the project.
 
 ## How to work on a feature
 After you have been assigned a task, create a new branch with the designated tag ID. For instance, you are assigned an issue tagged [DB-123]. Create a new branch by running `$ git checkout -b DB-123` and happy coding! Make sure to keep your local main and in-progress feature branches up to date with the repo's main branch.
@@ -23,7 +23,7 @@ After you have been assigned a task, create a new branch with the designated tag
 ## Pull Request Guidelines
 When you create a PR, there will be a template already there for you to fill out. Make sure you have these items on your PR, else it will be auto-rejected.
 
-* [Task ID] Verb-ify title (ex. "[DB-123] Implemented DB schema"
+* [Task ID] Verb-ify title (ex. "[DB-123] Implemented DB schema)"
 * Description: 1-3 sentences description of the feature
 * Test Plan: List out steps that the reviewer can mimic
 * Test Data: The test data you used to test your code (if appropriate)

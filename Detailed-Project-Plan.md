@@ -68,8 +68,8 @@ This isn't required but it'd be a nice quality of life improvement: to test this
 
 # Milestone 3: LCD Response
 You are in either one of these two situations:
-1. You are in possession of the Pi and are assigned a milestone 3 task
-2. You are NOT in possession of the Pi and are assigned a milestone 3 task
+1. [You are in possession of the Pi and are assigned a milestone 3 task](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Detailed-Project-Plan#you-are-in-possession-of-the-pi-and-are-assigned-a-milestone-3-task)
+2. [You are NOT in possession of the Pi and are assigned a milestone 3 task](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Detailed-Project-Plan#you-are-not-in-possession-of-the-pi-and-are-assigned-a-milestone-3-task)
 
 ## You are in possession of the Pi and are assigned a milestone 3 task
 You have two responsibilities:

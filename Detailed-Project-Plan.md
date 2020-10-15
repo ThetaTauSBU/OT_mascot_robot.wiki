@@ -1,10 +1,10 @@
 ## Buckle up fellas because this will be a journey...
-The project is broken up into five discrete milestones in order to encapsulate logical chunks of work.
+The project is broken up into four discrete milestones in order to encapsulate logical chunks of work.
 * [Milestone 1: Pi set up](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Detailed-Project-Plan#milestone-1-pi-set-up)
 * [Milestone 2: Voice Recognition](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Detailed-Project-Plan#milestone-2-voice-recognition)
 * [Milestone 3: LCD Response](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Detailed-Project-Plan#milestone-3-lcd-response)
 * [Milestone 4: Face Recognition](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Detailed-Project-Plan#milestone-4-face-recognition)
-* [Milestone 5: Motor Implementation](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Detailed-Project-Plan#milestone-5-motor-implementation)
+* [Stretch Goal: Motor Implementation](https://github.com/ThetaTauSBU/OT_mascot_robot/wiki/Detailed-Project-Plan#stretch-goal-motor-implementation)
 
 # Milestone 1: Pi set up
 TL;DR Here is the work required to complete this milestone:
@@ -67,9 +67,38 @@ This isn't required but it'd be a nice quality of life improvement: to test this
 6. Identify name of a chair (ex" Who is the current ___ char?")
 
 # Milestone 3: LCD Response
+You are in either one of these two situations:
+1. You are in possession of the Pi and are assigned a milestone 3 task
+2. You are NOT in possession of the Pi and are assigned a milestone 3 task
+
+## You are in possession of the Pi and are assigned a milestone 3 task
+You have two responsibilities:
+1. Implement your feature
+2. Integrate and test the feature on the Pi's hardware (including the LCD)
+
+Input should be coming from the microphone on the Pi and output should be sent to the LCD.
+
+## You are NOT in possession of the Pi and are assigned a milestone 3 task
+You only have one responsibility:
+1. Implement your feature
+
+You do not need to test your code with the Pi's hardware and LCD for obvious reasons. Implementation might be a little sketchy since you do not have a the Pi to provide input to, nor an LCD to provide output. So pretend your feature takes input/output from the command line. Once your PR is approved, the person who is in possession of the Pi will be responsible for integrating what you wrote with the LCD and testing it.
+
 ## Fetching a Response
-Will be updated after 10/13
+Depending on the use case you are assigned to implement, you may require different data sources:
+* Use cases that require Amazon DynamoDB
+> * Identify next event. (ex. "When is the next event?")
+> * Identify active member count. (ex. "How many active members?")
+> * Identify name of a chair (ex" Who is the current ___ char?")
+
+* Use cases that don't require Amazon DynamoDB
+> * Tell local weather (ex. "What is the weather?")
+> * Tell local time (ex. "What time is it?")
+> * Search nearest restaurant (ex. "What is the nearest restaurant?")
+
+The use cases that depend on Dynamo will require you to write a little database code in python in order to establish a connection to the DB and query it. The use cases that don't have that dependency can ignore any database code. It is up to the discretion of the contributor to figure out ways of fetching responses that don't rely on the DB.
+ 
 # Milestone 4: Face Recognition
 Will be updated after 10/14
-# Milestone 5: Motor Implementation
+# Stretch Goal: Motor Implementation
 Will be updated after 10/15

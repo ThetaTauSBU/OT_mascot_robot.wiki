@@ -96,6 +96,25 @@ You will have to install aws CLI. In your terminal run the following commands
 $ curl "https://awscli.amazonaws.com/AWSCLIV2.pkg" -o "AWSCLIV2.pkg"
 $ sudo installer -pkg AWSCLIV2.pkg -target /
 ```
+You will also have to set up the boto3 library. Install it be running
+```
+$ pip3 install boto3 --user
+```
+Set up your credentials for AWS by creating a file in the path `~/.aws/credentials` with the contents
+```
+[default]
+aws_access_key_id = YOUR_KEY
+aws_scret_access_key = YOUR_SECRET
+```
+DM Joey for these credentials, they should **NEVER** be pushed to github. Then create another file in the path `~/.aws/config` with the contents
+```
+[default]
+region=us-east-2
+```
+Run the sample script in `scripts/sample_db.py` and you should see the following outputted if you set everything up correctly.
+```
+{'Chair': 'none', 'FirstName': 'Anna', 'Active': False, 'LastName': 'Wu', 'Number': Decimal('1')}
+```
 
 * Use cases that don't require Amazon DynamoDB
 > * Tell local weather (ex. "What is the weather?")

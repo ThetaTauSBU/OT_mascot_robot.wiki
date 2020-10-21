@@ -90,9 +90,12 @@ Depending on the use case you are assigned to implement, you may require differe
 > * Identify next event. (ex. "When is the next event?")
 > * Identify active member count. (ex. "How many active members?")
 > * Identify name of a chair (ex" Who is the current ___ char?")
+
 You will have to install aws CLI. In your terminal run the following commands
-```$ curl "https://awscli.amazonaws.com/AWSCLIV2.pkg" -o "AWSCLIV2.pkg"
-$ sudo installer -pkg AWSCLIV2.pkg -target /```
+```
+$ curl "https://awscli.amazonaws.com/AWSCLIV2.pkg" -o "AWSCLIV2.pkg"
+$ sudo installer -pkg AWSCLIV2.pkg -target /
+```
 
 * Use cases that don't require Amazon DynamoDB
 > * Tell local weather (ex. "What is the weather?")

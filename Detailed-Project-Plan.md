@@ -104,7 +104,7 @@ Set up your credentials for AWS by creating a file in the path `~/.aws/credentia
 ```
 [default]
 aws_access_key_id = YOUR_KEY
-aws_scret_access_key = YOUR_SECRET
+aws_secret_access_key = YOUR_SECRET
 ```
 DM Joey for these credentials, they should **NEVER** be pushed to github. Then create another file in the path `~/.aws/config` with the contents
 ```
